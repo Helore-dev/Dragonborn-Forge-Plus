@@ -1,7 +1,6 @@
 # Dragonborn Forge Plus
 
-A character planner for the **Morning Star / Winds of the North** Skyrim SE
-modlist.
+A character planner for the Simonrim mods suit + Adept - An Apprentice Addon traits.
 
 > This copy adds the 10 traits from **Adept - An Apprentice Addon** to the
 > trait picker (42 traits total: the 32 from Apprentice plus Carnivore,
