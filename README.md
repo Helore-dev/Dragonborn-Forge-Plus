@@ -1,4 +1,4 @@
-# Dragonborn Forge
+# Dragonborn Forge Plus
 
 A character planner for the **Morning Star / Winds of the North** Skyrim SE
 modlist.
@@ -9,6 +9,14 @@ modlist.
 > Pyromaniac, Runner and Vegetarian). Adept traits are tagged **Adept**
 > in the picker. Everything else is unchanged from the copy this was built
 > from, and existing build links keep working.
+
+> This copy also merges the weapon perks from **AdamantWeaponPerks.esp**
+> into the One-handed, Two-handed and Archery trees (215 learnable perks):
+> Bone Crusher, Precise Cuts, Skull Splitter and Mortal Wounds are combined
+> single-rank perks, and Keen Edge, Killing Blow, Fell Stroke, Wrecking
+> Blow, Hunter's Stride and Rapid Fire are new level-90 on-kill perks.
+> Existing build links keep working; perks that no longer exist drop out
+> and merged perks cap at one rank.
 
 > Built specifically for Morning Star / Winds of the North. It may work for
 > other lists built on the same Simonrim suite, but the numbers are read from
@@ -23,7 +31,7 @@ attributes and effects.
 
 ### Character
 
-- **18 perk trees**, 213 learnable perks, laid out the way the game draws them.
+- **18 perk trees**, 215 learnable perks, laid out the way the game draws them.
 - **70 perk points** by level 100 (+1 Imperial, +1 Faithless, so 72 at most).
 - **Three power trees** on top of that, each with its own currency and cap, so
   they never compete with your level-up points:
@@ -129,6 +137,7 @@ Built against these versions:
 | Mod | Version | Provides |
 |---|---|---|
 | Adamant | 6.0.4 | perks |
+| Adamant Weapon Perks (merged) | — | merged weapon perks |
 | Hand to Hand | 2.0.1 | perks |
 | Thaumaturgy | 1.5 | perks, enchantments |
 | Aetherius | 2.15.1 | races |
