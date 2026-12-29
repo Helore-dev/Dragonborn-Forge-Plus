@@ -17,11 +17,6 @@ A character planner for the Simonrim mods suite + Adept - An Apprentice Addon tr
 > Existing build links keep working; perks that no longer exist drop out
 > and merged perks cap at one rank.
 
-> Built specifically for Morning Star / Winds of the North. It may work for
-> other lists built on the same Simonrim suite, but the numbers are read from
-> *this* modlist's plugins, so anything that differs will be wrong. The **Mod
-> versions** button shows exactly what the data was built from.
-
 Pick a name, race, class, trait, standing stone, devotion and beast form, spend
 perk points across the 18 skill trees, equip gear, and see the resulting
 attributes and effects.
